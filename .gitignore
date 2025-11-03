@@ -1,0 +1,21 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+# Jupyter
+.ipynb_checkpoints/
+# Env & tooling
+.env
+.venv/
+venv/
+env/
+# Data & outputs
+data/raw/
+data/interim/
+data/external/
+reports/figures/
+reports/tables/
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
